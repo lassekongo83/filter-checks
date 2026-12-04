@@ -62,7 +62,6 @@ adviral.s3.amazonaws.com
 advisa.se
 advisible.com
 advokaten.se
-affarerinorr.se
 affarsstaden.se
 affarsvarlden.se
 affiliatable.io
@@ -249,6 +248,7 @@ livsmedelsnyheter.se
 automation.se
 verkstadstidningen.se
 modernpsykologi.se
+transportnytt.se
 polistidningen.se
 densistavilan.se
 aletorget.se
@@ -435,6 +435,7 @@ inblick.se
 magazin24.se
 husbilskompisar.se
 powerbike.nu
+thaimassageguiden.se
 coop.se
 dagens.se
 prevent.se
@@ -481,7 +482,6 @@ packnet.se
 medtechmagazine.se
 recyclingnet.se
 rt-forum.se
-lifesciencenordic.com
 fri-kopenskap.se
 cleannet.se
 metal-supply.se
@@ -572,7 +572,6 @@ applets.ebxcdn.com
 apsis.one
 arbetet.se
 arbetsvarlden.se
-arjeplognytt.se
 arkitekten.se
 arkitektur.se
 artnotes.se
@@ -598,11 +597,11 @@ realtid.se
 fodertipset.se
 citiboard.se
 kritiker.se
+trivsio.se
 fraser.nu
 atvmag.se
 auction-release.mlpapi.com
 aurumforum.se
-transportnytt.se
 cykelmagasinet.se
 automotorsport.se
 autonytt.se
@@ -690,7 +689,6 @@ bilsport.se
 bilweb.se
 bilwebben.ax
 bio-link.se
-web-tools.se
 evertiq.se
 alandsradio.ax
 bio.se
@@ -719,6 +717,7 @@ gp.se
 hallandsposten.se
 hn.se
 mellerudsnyheter.se
+bokbesatt.se
 boktugg.se
 boneo.se
 bonniergaming.com
@@ -768,6 +767,7 @@ skogsforum.se
 ratio.se
 thefork.se
 masterskapssidan.com
+europaportalen.se
 burst-statistics.com
 bussmagasinet.se
 byggteknikforlaget.se
@@ -803,6 +803,7 @@ byggipedia.se
 byggnads.se
 byggnadsarbetaren.se
 byggvarlden.se
+hockeynews.se
 neuro.se
 bytelab.dk
 bytesverket.se
@@ -832,7 +833,6 @@ campingsverige.se
 canariajournalen.se
 cannabis.se
 cannabisifokus.se
-futsalmagasinet.se
 sd.se
 tfkriminalvard.se
 sportbilen.se
@@ -868,8 +868,9 @@ fokus.se
 chefstidningen.se
 cineasten.se
 cision.com
-citattorget.se
 ck.page
+clickfire.de
+clickfire.io
 cmd.mediahuset.se
 cmp.bonniernews.se
 cmp.radioplay.se
@@ -894,6 +895,7 @@ consent.trustarc.com
 consentframework.com
 consentmanager.net
 content.livesportmedia.eu
+content.viralize.tv
 continente.pt
 converdiant.com
 convertbox.com
@@ -991,18 +993,15 @@ datahjelperne.no
 annonsere.gulesider.no
 annonsmarknan.se
 studeravidare.se
-frontkick.online
 fojo.se
 sverigestidskrifter.se
 dayviews.com
 deals.innocode.no
-deliquate.se
 delivery.youplay.se
 dental24.se
 handelskammarenvarmland.se
 enahabo.se
 placera.se
-svenskgastroenterologi.se
 arstiderna.com
 designbase.se
 sistaminuten.se
@@ -1171,7 +1170,6 @@ uppsalanyheter.se
 rotter.se
 eu-north-1.amazonaws.com
 eugamblers.org
-europaportalen.se
 eventeffect.se
 executiveeffect.se
 saleseffect.se
@@ -1271,6 +1269,7 @@ svenskafans.com
 vinted.se
 global.morningstar.com
 fotbolldirekt.se
+innebandymagazinet.se
 flm.nu
 flygtorget.se
 fn.se
@@ -1278,7 +1277,6 @@ elinstallatoren.se
 vvsforum.se
 folkpool.se
 folkspel.se
-fontwp.com
 forms.hsforms.com
 forskoletidningen.se
 forstasidorna.se
@@ -1292,7 +1290,6 @@ forum.robsoft.nu
 forvaltarforum.se
 fotboll-tv.se
 fotboll.com
-innebandymagazinet.se
 alba.nu
 padeldirekt.se
 formeldirekt.se
@@ -1331,8 +1328,6 @@ funnygames.se
 nyckelspel.se
 fuska.nu
 fuska.se
-newsvoice.se
-obsid.se
 fysioterapi.se
 fssweden.se
 tinyurl.se
@@ -1368,6 +1363,7 @@ glitnoraffiliates.com
 globalpolitics.se
 globalportalen.org
 gmfk.nu
+gnsnpaw.com
 gnuheter.com
 go.affiliationcloud.com
 go.ezodn.com
@@ -1446,10 +1442,10 @@ matpriskollen.se
 heroaffiliates.com
 herokuapp.com
 hifitorget.se
+synonymer.se
 himlentv7.se
 hippson.se
 historiskan.se
-hockeynews.se
 hojen.nu
 holid.io
 homeq.se
@@ -1466,7 +1462,6 @@ kandisvarlden.com
 husbilsskolan.se
 husbyggaren.se
 huvudvarksforbundet.se
-i.posthog.com
 ica.se
 apotekhjartat.se
 tele2.se
@@ -1505,13 +1500,13 @@ sjomatsframjandet.se
 iconosquare.com
 idrottsbranschen.se
 ifiske.se
+ifkgoteborg.se
 ifragasatt.se
 images-ads.aland.com
 images.woo.a2d.tv
 imasdk.googleapis.com
 imbox.io
 img.feber.se
-img.podcast24.org
 img.upsales.com
 imgix.net
 imgsct.cookiebot.com
@@ -1643,7 +1638,6 @@ killsteal.se
 kingsizemag.se
 kingsumo.com
 kit.com
-kittad.se
 tvmatchen.nu
 klaviyo.com
 klimatnytt.se
@@ -1673,6 +1667,7 @@ kultur1.se
 kulturbloggen.com
 kulturdelen.nu
 kundvisaren.se
+rejsa.nu
 kvalitetsmagasinet.se
 miljo-utveckling.se
 techtidningen.se
@@ -1701,6 +1696,7 @@ brinkenbakar.se
 leadconnect.ipmaxi.se
 leadenhancer.com
 leazard.io
+leeadsadprofit.tech
 lendo.se
 levandehistoria.se
 lexbase.se
@@ -1723,11 +1719,11 @@ live-tag.creatopy.net
 liveagent.se
 betongforeningen.se
 ordfrontmagasin.se
-motorsportbladet.se
 nitroz.se
 magasinethockey.se
 twostrokerider.se
 eqotime.com
+newsvoice.se
 tranakampsport.se
 infobladet.com
 svenskamagasinet.nu
@@ -1895,6 +1891,7 @@ media.dagensps.se
 media.jw-it.se
 mediacreeper.com
 mediacreeper.se
+mediadelivery.net
 mediaintelliview.com
 mediakraft.se
 mediaserver.gvcaffiliates.com.cdn.cloudflare.net
@@ -1916,6 +1913,7 @@ surfa.se
 minimalisterna.se
 missaffiliate.com
 missatsamtal.se
+missil.se
 misssite.com
 tyda.se
 speakpipe.com
@@ -1946,6 +1944,7 @@ network-n.com
 neuwo.ai
 newstag.com
 newstats.blogg.se
+obsid.se
 newweather.se
 nextconomy.se
 nichehuset.dk
@@ -1987,6 +1986,7 @@ nyhetsbyranjarva.se
 revisionsvarlden.se
 radiosol.se
 opusmagasin.se
+vmhockey.se
 obj.fotosidan.se
 obosdamallsvenskan.se
 elitettan.se
@@ -2019,11 +2019,11 @@ petrk.com
 piano.io
 pilsner.nu
 pipedrive.com
-pixel.playbuzz.com
 pji.nu
 platform.linkedin.com
 platform.tumblr.com
 platssajten.se
+plaus.alltomelbil.se
 plausible.io
 plausible.webfokus.no
 playable.com
@@ -2037,6 +2037,7 @@ pokerforum.nu
 popularastronomi.se
 popupsmart.com
 portalhc.com
+posthog.com
 sportfack.se
 minhast.se
 kalleanka.se
@@ -2082,7 +2083,6 @@ reco.se
 reddit.com
 redeal.se
 referralhero.com
-rejsa.nu
 rek.ai
 rekai.se
 rektek.se
@@ -2166,6 +2166,7 @@ shoegazing.se
 si.se
 sweden.se
 signals.tt.se
+travronden.se
 siljanskok.se
 siriusbandy.se
 vetlandabk.se
@@ -2176,6 +2177,7 @@ skanesport.se
 skargarden.se
 marcusoscarsson.se
 tvsporten.nu
+hurbra.se
 skogsentreprenorerna.se
 skogsforum.pro
 skrattnet.se
@@ -2203,7 +2205,6 @@ spelguiden.samnytt.se
 spelwidgets.se
 sportal.se
 sportbloggare.com
-sportnik.com
 sportnyheter.nu
 sport24.nu
 sprida.se
@@ -2325,11 +2326,9 @@ sxk.se
 sydnarkenytt.se
 sync.3fmediagroup.com
 synonyma.se
-synonymer.se
 t.atmng.io
 t.elasticsuite.io
 t.fastcmp.com
-tabyallehanda.se
 tags.tiqcdn.com
 tally.so
 tapet.bnek.bn.nr
@@ -2348,6 +2347,7 @@ tennis.se
 termsfeed.com
 terrariedjur.se
 testfakta.se
+tfw.bz
 tibaco.net
 tidningenbalans.se
 tidningensvenskpolis.se
@@ -2383,7 +2383,6 @@ traning40plus.se
 transport.se
 travelgrip.se
 travellink.se
-travronden.se
 travrondenspel.se
 breedly.com
 travtjansten.se
@@ -2400,7 +2399,6 @@ uex.se
 um.merinfo.se
 umami.nordiskehandel.cloud
 ungdomar.se
-universitetsmedia.se
 uppsatser.se
 upsales.com
 usabil.nu
@@ -2446,7 +2444,6 @@ arkeologikonsult.se
 visitors.now
 vittsjobjarnum.nu
 vk.com
-vmhockey.se
 vmj.se
 voodoofilm.org
 vovve.net
@@ -2473,7 +2470,6 @@ woomio.com
 worldoftulo.com
 woxikon.se
 wurfl.io
-www-kittad-se.filesusr.com
 www.aftonbladet.se
 xn--lgenhet-5wa.nu
 xn--spelvrlden-u5a.se
